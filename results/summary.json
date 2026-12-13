@@ -1,0 +1,143 @@
+{
+  "sc_density": 0.30597014925373134,
+  "hubs": [
+    "L_isthmuscingulate",
+    "L_precuneus",
+    "L_rostralmiddlefrontal",
+    "L_superiorfrontal",
+    "L_superiorparietal",
+    "L_insula",
+    "R_isthmuscingulate",
+    "R_lateralorbitofrontal",
+    "R_precuneus",
+    "R_superiorfrontal",
+    "R_superiorparietal",
+    "R_insula"
+  ],
+  "rich_club_k_range": [
+    23,
+    32
+  ],
+  "rich_club_max_phi_norm": 1.1654641535410744,
+  "n_risk_genes_in_ahba": 151,
+  "thinning_hubs_mean": 0.3066666666666667,
+  "thinning_nonhubs_mean": 0.27839285714285716,
+  "maps": [
+    {
+      "map": "degree (DWI)",
+      "rho": 0.19047378308488286,
+      "p_spin": 0.20957904209579042,
+      "p_random_genes": NaN
+    },
+    {
+      "map": "SC-FC coupling (DWI + rs-fMRI)",
+      "rho": -0.032931273316477425,
+      "p_spin": 0.8142185781421858,
+      "p_random_genes": NaN
+    },
+    {
+      "map": "SCZ risk-gene expression (151 genes, AHBA)",
+      "rho": 0.15905321742140877,
+      "p_spin": 0.45155484451554845,
+      "p_random_genes": 0.0856914308569143
+    }
+  ],
+  "crossspecies": [
+    {
+      "method": "Fisher + FDR",
+      "n_chimp": 5,
+      "precision": 0.968,
+      "recall": 0.128,
+      "fp": 0.167
+    },
+    {
+      "method": "Fisher + FDR",
+      "n_chimp": 10,
+      "precision": 0.954,
+      "recall": 0.709,
+      "fp": 1.067
+    },
+    {
+      "method": "Fisher + FDR",
+      "n_chimp": 20,
+      "precision": 0.908,
+      "recall": 0.968,
+      "fp": 3.033
+    },
+    {
+      "method": "Fisher + FDR",
+      "n_chimp": 40,
+      "precision": 0.853,
+      "recall": 0.998,
+      "fp": 5.333
+    },
+    {
+      "method": "Fisher + FDR + rare in chimp",
+      "n_chimp": 5,
+      "precision": 0.968,
+      "recall": 0.128,
+      "fp": 0.167
+    },
+    {
+      "method": "Fisher + FDR + rare in chimp",
+      "n_chimp": 10,
+      "precision": 0.979,
+      "recall": 0.706,
+      "fp": 0.5
+    },
+    {
+      "method": "Fisher + FDR + rare in chimp",
+      "n_chimp": 20,
+      "precision": 0.985,
+      "recall": 0.967,
+      "fp": 0.467
+    },
+    {
+      "method": "Fisher + FDR + rare in chimp",
+      "n_chimp": 40,
+      "precision": 0.998,
+      "recall": 0.998,
+      "fp": 0.067
+    },
+    {
+      "method": "consistency 60%",
+      "n_chimp": 5,
+      "precision": 0.164,
+      "recall": 0.862,
+      "fp": 132.733
+    },
+    {
+      "method": "consistency 60%",
+      "n_chimp": 10,
+      "precision": 0.149,
+      "recall": 0.863,
+      "fp": 147.9
+    },
+    {
+      "method": "consistency 60%",
+      "n_chimp": 20,
+      "precision": 0.146,
+      "recall": 0.863,
+      "fp": 151.633
+    },
+    {
+      "method": "consistency 60%",
+      "n_chimp": 40,
+      "precision": 0.14,
+      "recall": 0.863,
+      "fp": 159.667
+    }
+  ],
+  "end_to_end": [
+    {
+      "scenario": "A: planted in high-thinning regions",
+      "mean_rho": 0.4708278863985091,
+      "frac_p_below_005": 1.0
+    },
+    {
+      "scenario": "B: planted at random",
+      "mean_rho": 0.03194411279188699,
+      "frac_p_below_005": 0.0
+    }
+  ]
+}

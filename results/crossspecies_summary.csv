@@ -1,0 +1,13 @@
+method,n_chimp,precision,recall,fp
+Fisher + FDR,5,0.968,0.128,0.167
+Fisher + FDR,10,0.954,0.709,1.067
+Fisher + FDR,20,0.908,0.968,3.033
+Fisher + FDR,40,0.853,0.998,5.333
+Fisher + FDR + rare in chimp,5,0.968,0.128,0.167
+Fisher + FDR + rare in chimp,10,0.979,0.706,0.5
+Fisher + FDR + rare in chimp,20,0.985,0.967,0.467
+Fisher + FDR + rare in chimp,40,0.998,0.998,0.067
+consistency 60%,5,0.164,0.862,132.733
+consistency 60%,10,0.149,0.863,147.9
+consistency 60%,20,0.146,0.863,151.633
+consistency 60%,40,0.14,0.863,159.667

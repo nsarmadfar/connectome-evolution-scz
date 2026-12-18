@@ -1,12 +1,16 @@
 # Connectome evolution and schizophrenia: a small reproduction on open data
 
-In 2019, van den Heuvel and colleagues compared human and chimpanzee connectomes and found that the connections only humans have overlap with the brain regions affected in schizophrenia. I wanted to understand how that kind of analysis is built, step by step, so I rebuilt its main parts in Python on data that anyone can download.
+In 2019, van den Heuvel and colleagues compared human and chimpanzee connectomes and found that the connections only humans have overlap with the brain regions affected in schizophrenia. I wanted to understand how that kind of analysis is built, step by step, so this project rebuilds its main parts in Python on data that anyone can download.
 
 The project has three parts:
 
 1. **Human connectome on real data.** Group structural connectivity from HCP diffusion MRI and functional connectivity from HCP resting-state fMRI (68 Desikan-Killiany regions). I compute degree, hubs, a weighted rich-club curve and structure-function coupling per region.
-2. **Comparison with schizophrenia and genetics on real data.** ENIGMA schizophrenia cortical thickness effect sizes (FreeSurfer-based, van Erp et al. 2018) and Allen Human Brain Atlas expression of genes near the schizophrenia GWAS loci. Every map-to-map comparison is tested with a spin test I wrote myself.
+2. **Comparison with schizophrenia and genetics on real data.** ENIGMA schizophrenia cortical thickness effect sizes (FreeSurfer-based, van Erp et al. 2018) and Allen Human Brain Atlas expression of genes near the schizophrenia GWAS loci. Every map-to-map comparison is tested with a spin test written for this project.
 3. **Cross-species method, checked on simulated data.** A way to call human-specific connections from two groups of noisy subject connectomes. I could not get chimpanzee scans here, so the chimpanzee group is simulated from the real human connectome with planted differences, and I measure how many of them each method finds.
+
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong. When this README says "I", it means this shared work, but the code and most of the analysis choices are Claude's.
 
 ## Results
 
